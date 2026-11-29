@@ -29,10 +29,10 @@ La touche Globe agit comme une touche **Fn** traditionnelle :
 | Raccourci | Action |
 |-----------|---------|
 | `🌐 + ↑` | Page précédente |
-| `Globe + ↓` | Page suivante |
-| `Globe + ←` | Début du document |
-| `Globe + →` | Fin du document |
-| `Globe + Suppr.` | Suppression vers l'avant |
+| `🌐 + ↓` | Page suivante |
+| `🌐 + ←` | Début du document |
+| `🌐 + →` | Fin du document |
+| `🌐 + Suppr.` | Suppression vers l'avant |
 
 ---
 
@@ -49,8 +49,8 @@ Si plusieurs langues ou dispositions de clavier sont installées :
 
 | Raccourci | Action |
 |-----------|---------|
-| `Globe + Ctrl + Flèches` | Ancrer une fenêtre sur un bord de l'écran |
-| `Globe + Ctrl + F` | Agrandir la fenêtre au bureau |
+| `🌐 + Ctrl(^) + Flèches (⬅️⬆️➡️⬇️)` | Ancrer une fenêtre sur un bord de l'écran |
+| `🌐 + Ctrl(^) + F` | Agrandir la fenêtre au bureau |
 | Variantes avec `Shift` et `Option` | Organiser automatiquement plusieurs fenêtres |
 
 ---
@@ -59,10 +59,10 @@ Si plusieurs langues ou dispositions de clavier sont installées :
 
 | Raccourci | Action |
 |-----------|---------|
-| `Globe + F` | Activer ou quitter le plein écran |
-| `Globe + H` | Masquer les fenêtres |
-| `Globe + M` | Déplacer le focus vers la barre de menus |
-| `Globe + Shift + A` | Ouvrir ou fermer le navigateur d'applications |
+| `🌐 + F` | Activer ou quitter le plein écran |
+| `🌐 + H` | Masquer les fenêtres |
+| `🌐 + M` | Déplacer le focus vers la barre de menus |
+| `🌐 + Shift + A` | Ouvrir ou fermer le navigateur d'applications |
 
 ---
 
