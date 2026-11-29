@@ -28,7 +28,7 @@ La touche Globe agit comme une touche **Fn** traditionnelle :
 
 | Raccourci | Action |
 |-----------|---------|
-| `Globe + ↑` | Page précédente |
+| `🌐 + ↑` | Page précédente |
 | `Globe + ↓` | Page suivante |
 | `Globe + ←` | Début du document |
 | `Globe + →` | Fin du document |
