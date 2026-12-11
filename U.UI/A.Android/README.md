@@ -59,7 +59,7 @@ emulator -list-avds
 Exemple :
 
 ```text
-Pixel_9_API_36
+Pixel_9a
 ```
 
 ## Étape 2 : Arrêter l'émulateur
@@ -71,8 +71,31 @@ adb -s emulator-5554 emu kill
 ## Étape 3 : Réinitialiser l'émulateur
 
 ```bash
-emulator -avd Pixel_9_API_36 -wipe-data
+emulator -avd Pixel_9a -wipe-data
 ```
+<details>
+
+```powershell
+INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+INFO         | Found systemPath /Users/valiha/Library/Android/sdk/system-images/android-37.0/google_apis_playstore/arm64-v8a/
+INFO         | Saving last run QEMU version for the AVD to 2
+INFO         | Guest usage of host flag 'VulkanVirtualQueue' will be ignored.
+INFO         | Increasing RAM size to 4096MB
+INFO         | Guest GLES Driver: Auto (ext controls)
+INFO         | API level 37 requires GLES 3.1, using ANGLE on Vulkan for GLES.
+INFO         | emuglConfig_init: vulkan_mode_selected:host gles_mode_selected:angle
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `Pixel_9a` are met
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU requirements to run avd: `Pixel_9a` are passed
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Ok: System requirements to run avd: `Pixel_9a` are met
+FATAL        | Running multiple emulators with the same AVD is an experimental feature.Please use -read-only flag to enable this feature.
+```
+    
+</details>
 
 Remplacer `Pixel_9_API_36` par le nom réel de votre émulateur.
 
